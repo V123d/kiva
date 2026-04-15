@@ -1,0 +1,36 @@
+# 数据文件（过大）
+*.csv
+
+# PDF文件
+*.pdf
+
+# Python缓存
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# IDE配置
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 系统文件
+.DS_Store
+Thumbs.db
+
+# 大创项目原文档
+*项目执行情况简介.docx
+*研究摘要报告.docx
+
+# 模型文件（可选，如需可保留）
+*.pkl
+*.joblib
+*.h5
+*.pth
+
+# 虚拟环境
+venv/
+env/
+.venv/
